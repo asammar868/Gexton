@@ -1,0 +1,442 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    background: #eef2ff;
+}
+
+
+.navbar {
+
+    width: 90%;
+    margin: 20px auto;
+    padding: 18px 30px;
+    background: white;
+    border-radius: 15px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+
+}
+
+
+.logo {
+
+    font-size: 30px;
+    font-weight: 800;
+    color: #1d4ed8;
+
+}
+
+
+
+.navbar ul {
+
+    display: flex;
+    gap: 30px;
+    list-style: none;
+
+}
+
+
+.navbar ul li a {
+
+    text-decoration: none;
+    color: #333;
+    font-size: 17px;
+    font-weight: 600;
+
+}
+
+
+
+.navbar ul li a:hover {
+
+    color: #1d4ed8;
+
+}
+
+
+
+.carousel {
+
+    width: 90%;
+    max-width: 1200px;
+
+    height: 550px;
+
+    margin: 40px auto;
+
+    overflow: hidden;
+
+    border-radius: 25px;
+
+    position: relative;
+
+}
+
+
+
+.slides {
+
+    height: 100%;
+    display: flex;
+    transition: .8s;
+
+}
+
+
+
+.slide {
+
+    min-width: 100%;
+    position: relative;
+
+}
+
+
+
+.slide img {
+
+    width: 100%;
+    height: 550px;
+
+    object-fit: cover;
+
+}
+
+
+
+.slide::after {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, .55);
+
+}
+
+
+
+
+.overlay {
+
+    position: absolute;
+
+    top: 50%;
+    left: 8%;
+
+    transform: translateY(-50%);
+
+    color: white;
+
+    z-index: 2;
+
+    width: 80%;
+
+}
+
+
+
+.overlay h1 {
+
+    font-size: 50px;
+
+    line-height: 1.2;
+
+}
+
+
+
+.overlay p {
+
+    font-size: 20px;
+
+    margin: 20px 0;
+
+}
+
+
+
+button {
+
+    padding: 12px 30px;
+
+    border: none;
+
+    border-radius: 30px;
+
+    background: #1d4ed8;
+
+    color: white;
+
+    cursor: pointer;
+
+}
+
+
+
+.arrow {
+
+    position: absolute;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    width: 55px;
+
+    height: 55px;
+
+    border-radius: 50%;
+
+    background: white;
+
+    color: #1d4ed8;
+
+    font-size: 25px;
+
+    z-index: 5;
+
+}
+
+
+
+.prev {
+
+    left: 20px;
+
+}
+
+
+
+.next {
+
+    right: 20px;
+
+}
+
+
+.dots {
+
+    position: absolute;
+
+    bottom: 20px;
+
+    width: 100%;
+
+    text-align: center;
+
+    z-index: 5;
+
+}
+
+
+
+.dots span {
+
+    display: inline-block;
+
+    width: 14px;
+
+    height: 14px;
+
+    background: white;
+
+    border-radius: 50%;
+
+    margin: 5px;
+
+}
+
+
+#gallery {
+
+    padding: 60px 5%;
+
+    text-align: center;
+
+}
+
+
+
+#gallery h2,
+#contact h2 {
+
+    font-size: 40px;
+
+    color: #1d4ed8;
+
+    margin-bottom: 30px;
+
+}
+
+
+
+.gallery-box {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+
+}
+
+.gallery-box img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+#contact {
+    width: 90%;
+    margin: 40px auto;
+    padding: 40px;
+    background: white;
+    text-align: center;
+    border-radius: 20px;
+}
+
+#contact p {
+    font-size: 18px;
+    margin: 15px;
+}
+
+@media(max-width:900px) {
+    .navbar {
+        padding: 20px;
+    }
+
+    .overlay h1 {
+        font-size: 38px;
+    }
+
+    .carousel {
+        height: 450px;
+    }
+
+    .slide img {
+        height: 450px;
+    }
+
+    .gallery-box img {
+        width: 250px;
+    }
+}
+
+@media(max-width:600px) {
+    .navbar {
+        width: 95%;
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .navbar ul {
+        width: 100%;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .navbar ul li a {
+        font-size: 14px;
+    }
+
+    .carousel {
+        width: 95%;
+        height: 350px;
+        margin-top: 25px;
+    }
+
+    .slide img {
+        height: 350px;
+    }
+
+    .overlay {
+        left: 6%;
+        width: 85%;
+    }
+
+    .overlay h1 {
+        font-size: 25px;
+    }
+
+    .overlay p {
+        font-size: 14px;
+        margin: 15px 0;
+    }
+
+    .overlay button {
+        padding: 10px 20px;
+    }
+
+    .arrow {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+    }
+
+    .prev {
+        left: 10px;
+    }
+
+    .next {
+        right: 10px;
+    }
+
+    #gallery {
+        padding: 40px 5%;
+    }
+
+    #gallery h2,
+    #contact h2 {
+        font-size: 30px;
+    }
+
+    .gallery-box {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .gallery-box img {
+        width: 100%;
+        height: 220px;
+    }
+
+    #contact {
+        width: 95%;
+        padding: 25px 15px;
+    }
+
+    #contact p {
+        font-size: 15px;
+    }
+}
